@@ -1,15 +1,15 @@
 # Fdb version 4
-["bibtex thesis"] 1796924512.6646 "thesis.aux" "thesis.bbl" "thesis" 1796924518.86082 0
+["bibtex thesis"] 1796924512.6646 "thesis.aux" "thesis.bbl" "thesis" 1796929344.25775 0
   "./bibliography.bib" 1794257212 2468 83724b841bc14fd8573401686f8668e1 ""
   "/usr/share/texmf-dist/bibtex/bst/base/plain.bst" 1775415801 20613 bd3fbfa9f64872b81ac57a0dd2ed855f ""
-  "portada.aux" 1796924513.97303 729 0075f1d36897da23b422c66c85a5a87d "pdflatex"
-  "thesis.aux" 1796924518.47305 12583 a56f4185eaac3cc0ce218cc0507774eb "pdflatex"
+  "portada.aux" 1796929339.88402 729 0075f1d36897da23b422c66c85a5a87d "pdflatex"
+  "thesis.aux" 1796929343.85804 12583 a56f4185eaac3cc0ce218cc0507774eb "pdflatex"
   (generated)
   "thesis.bbl"
   "thesis.blg"
   (rewritten before read)
-["pdflatex"] 1796924512.73538 "/home/gabomars/Documentos/goodstein/thesis.tex" "thesis.pdf" "thesis" 1796924518.86115 0
-  "/home/gabomars/Documentos/goodstein/thesis.tex" 1796924500.22357 13340 b8ed19934d634e7feeaa01bb56d99f00 ""
+["pdflatex"] 1796929338.77087 "/home/gabomars/Documentos/GitHub/goodstein/thesis.tex" "thesis.pdf" "thesis" 1796929344.25799 0
+  "/home/gabomars/Documentos/GitHub/goodstein/thesis.tex" 1796924500.22357 13340 b8ed19934d634e7feeaa01bb56d99f00 ""
   "/usr/share/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1775415801 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/share/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc" 1775415801 2900 1537cc8184ad1792082cd229ecc269f4 ""
   "/usr/share/texmf-dist/fonts/tfm/jknappen/ec/ecbi1200.tfm" 1775415801 3072 ccae1a240ab272417e4399fe942df546 ""
@@ -319,13 +319,13 @@
   "52_code.tex" 1790165252 1709 38dcc11e4f26e9e33992da192d7cc1fd ""
   "escudo-esfm.png" 1758820682 134199 8f709f8d720b75e08765a6ff7bb8f195 ""
   "logo-ipn.png" 1758820682 147498 40381edea393937dadfc6ef593c8c576 ""
-  "portada.aux" 1796924513.97303 729 0075f1d36897da23b422c66c85a5a87d "pdflatex"
+  "portada.aux" 1796929339.88402 729 0075f1d36897da23b422c66c85a5a87d "pdflatex"
   "portada.tex" 1782253104 2424 773218563445160e8de761a33dced65b ""
-  "thesis.aux" 1796924518.47305 12583 a56f4185eaac3cc0ce218cc0507774eb "pdflatex"
+  "thesis.aux" 1796929343.85804 12583 a56f4185eaac3cc0ce218cc0507774eb "pdflatex"
   "thesis.bbl" 1796924512.72802 2109 15eded2fd4b960052dbcf1339ee7bb61 "bibtex thesis"
-  "thesis.out" 1796924518.47844 4635 c9fe5f0b91cd35227f6f8d2e4498429c "pdflatex"
+  "thesis.out" 1796929343.86204 4635 c9fe5f0b91cd35227f6f8d2e4498429c "pdflatex"
   "thesis.tex" 1796924500.22357 13340 b8ed19934d634e7feeaa01bb56d99f00 ""
-  "thesis.toc" 1796924518.47844 2208 a344eef860c2c5b0c1b87c8f75596b1a "pdflatex"
+  "thesis.toc" 1796929343.86204 2208 a344eef860c2c5b0c1b87c8f75596b1a "pdflatex"
   (generated)
   "portada.aux"
   "thesis.aux"

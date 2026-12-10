@@ -1,7 +1,7 @@
-PWD /home/gabomars/Documentos/goodstein
+PWD /home/gabomars/Documentos/GitHub/goodstein
 INPUT /usr/share/texmf-dist/web2c/texmf.cnf
 INPUT /var/lib/texmf/web2c/pdftex/pdflatex.fmt
-INPUT /home/gabomars/Documentos/goodstein/thesis.tex
+INPUT /home/gabomars/Documentos/GitHub/goodstein/thesis.tex
 OUTPUT thesis.log
 INPUT /usr/share/texmf-dist/tex/latex/base/book.cls
 INPUT /usr/share/texmf-dist/tex/latex/base/book.cls
