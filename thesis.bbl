@@ -1,55 +1,58 @@
 \begin{thebibliography}{10}
-\providecommand{\url}[1]{\texttt{#1}}
-\providecommand{\urlprefix}{URL }
-\expandafter\ifx\csname urlstyle\endcsname\relax
-  \providecommand{\doi}[1]{doi:\discretionary{}{}{}#1}\else
-  \providecommand{\doi}{doi:\discretionary{}{}{}\begingroup
-  \urlstyle{rm}\Url}\fi
-\providecommand{\eprint}[2][]{\url{#2}}
-
-\bibitem{Goodstein}
-Kirby~L., Paris~J., \textit{Accessible independence results for Peano
-  arithmetic}, Bulletin of the London Mathematical Society, (1982),
-  \textbf{14}, 285--293.
-
-\bibitem{SetTheory}
-Just~W., Weese~M., \textit{Discovery modern set theory}, Vol.~1, American
-  Mathematical Society, (1996).
-
-\bibitem{Ultrafilter}
-Fernández~Bretón~D.~J., \textit{Using ultrafilters to prove Ramsey-type
-  Theorem}, The American Mathematical Monthly, (2021), \textbf{129}, 116--131.
-
-\bibitem{logic}
-Enderton~H.~B., \textit{A mathematical introduction to logic}, Academic Press
-  Inc., (1972).
-
-\bibitem{comp1}
-Weber~R., \textit{Computability theory}, American Mathematical Society, 1 edn.,
-  (1977).
-
-\bibitem{indicators}
-Kaye~R., \textit{Models of Peano Arithmetic}, Oxford University Press, 1 edn.,
-  (1991).
-
-\bibitem{demoscomp}
-Schwichtenberg~H., Wainer~S.~S., \textit{Proofs and computations}, Cambridge
-  University Press, 1 edn., (2012).
 
 \bibitem{Ultraproducts}
-Chang~C.~C., Keisler~H.~J., \textit{Model theory}, Elsevier Science Publishers,
-  3 edn., (1990).
+C.~C. Chang and H.~J. Keisler.
+\newblock {\em \textit{Model theory}}.
+\newblock Elsevier Science Publishers, 3 edition, (1990).
+
+\bibitem{logic}
+Herbert~B. Enderton.
+\newblock {\em \textit{A mathematical introduction to logic}}.
+\newblock Academic Press Inc., (1972).
+
+\bibitem{Ultrafilter}
+David~José Fernández~Bretón.
+\newblock Using ultrafilters to prove ramsey-type theorem.
+\newblock {\em \textit{Using ultrafilters to prove Ramsey-type Theorem}, The American Mathematical Monthly}, 129:116--131, (2021).
 
 \bibitem{thmsigma1comp}
-Hájek~P., Pudlák~P., \textit{Metamathematics of first-order arithmetic},
-  Cambridge University Press, 1 edn., (1998).
+Petr Hájek and Pavel Pudlák.
+\newblock {\em \textit{Metamathematics of first-order arithmetic}}.
+\newblock Cambridge University Press, 1 edition, (1998).
+
+\bibitem{SetTheory}
+Winfied Just and Martin Weese.
+\newblock {\em \textit{Discovery modern set theory}}, volume~1.
+\newblock American Mathematical Society, (1996).
+
+\bibitem{indicators}
+Richard Kaye.
+\newblock {\em \textit{Models of Peano Arithmetic}}.
+\newblock Oxford University Press, 1 edition, (1991).
 
 \bibitem{KetonenSolovay}
-Ketonen~J., Solovay~R., \textit{Using ultrafilters to prove Ramsey-type
-  Theorem}, Annals of Mathematics, (1981), \textbf{113}, 267--314.
+Jussi Ketonen and Robert Solovay.
+\newblock Using ultrafilters to prove ramsey-type theorem.
+\newblock {\em \textit{Using ultrafilters to prove Ramsey-type Theorem}, Annals of Mathematics}, 113:267--314, (1981).
+
+\bibitem{Goodstein}
+Laurie Kirby and Jeff Paris.
+\newblock Accessible independence results for peano arithmetic.
+\newblock {\em \textit{Accessible independence results for Peano arithmetic}, Bulletin of the London Mathematical Society}, 14:285--293, (1982).
+
+\bibitem{demoscomp}
+Helmut Schwichtenberg and Stanley~S. Wainer.
+\newblock {\em \textit{Proofs and computations}}.
+\newblock Cambridge University Press, 1 edition, (2012).
 
 \bibitem{gerarquias}
-Wainer~S.~S., \textit{A classification of the ordinal recursive functions},
-  Arch. math. Logik, (1970), \textbf{13}, 136--153.
+Stanley~S. Wainer.
+\newblock A classification of the ordinal recursive functions.
+\newblock {\em \textit{A classification of the ordinal recursive functions}, Arch. math. Logik}, 13:136--153, (1970).
+
+\bibitem{comp1}
+Rebecca Weber.
+\newblock {\em \textit{Computability theory}}.
+\newblock American Mathematical Society, 1 edition, (1977).
 
 \end{thebibliography}
