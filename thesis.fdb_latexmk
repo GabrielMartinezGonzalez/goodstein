@@ -1,14 +1,14 @@
 # Fdb version 4
-["bibtex thesis"] 1796924512.6646 "thesis.aux" "thesis.bbl" "thesis" 1796929344.25775 0
+["bibtex thesis"] 1797618776.75387 "thesis.aux" "thesis.bbl" "thesis" 1797618838.78062 0
   "./bibliography.bib" 1794257212 2468 83724b841bc14fd8573401686f8668e1 ""
   "/usr/share/texmf-dist/bibtex/bst/base/plain.bst" 1775415801 20613 bd3fbfa9f64872b81ac57a0dd2ed855f ""
-  "portada.aux" 1796929339.88402 729 0075f1d36897da23b422c66c85a5a87d "pdflatex"
-  "thesis.aux" 1796929343.85804 12583 a56f4185eaac3cc0ce218cc0507774eb "pdflatex"
+  "portada.aux" 1797618835.2707 729 0075f1d36897da23b422c66c85a5a87d "pdflatex"
+  "thesis.aux" 1797618838.52445 12738 9dfd761221c3db817fee138e0f887cb4 "pdflatex"
   (generated)
   "thesis.bbl"
   "thesis.blg"
   (rewritten before read)
-["pdflatex"] 1796929338.77087 "/home/gabomars/Documentos/GitHub/goodstein/thesis.tex" "thesis.pdf" "thesis" 1796929344.25799 0
+["pdflatex"] 1797618834.42512 "/home/gabomars/Documentos/GitHub/goodstein/thesis.tex" "thesis.pdf" "thesis" 1797618838.7808 0
   "/home/gabomars/Documentos/GitHub/goodstein/thesis.tex" 1796924500.22357 13340 b8ed19934d634e7feeaa01bb56d99f00 ""
   "/usr/share/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1775415801 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/share/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc" 1775415801 2900 1537cc8184ad1792082cd229ecc269f4 ""
@@ -299,8 +299,8 @@
   "01_abstrac.tex" 1794266604 1084 40f16e4790c9839dc5c855b458304843 ""
   "01_resumen.tex" 1794266378 1173 5e65f3d4d7cba8c5408df8118ccdc4c0 ""
   "03_introduccion.tex" 1794354012 8631 260f9c8cadbce7d8ee83b6a3fc0d710c ""
-  "11_propiedades_de_los_ordinales.tex" 1795472544 35804 c0c5145e70c9f7ca5fc4a386e46ad8f1 ""
-  "12_aritmetica_ordinal.tex" 1795472794 10187 16d9f1eb84c8d47d7024e0e6cd19cc4e ""
+  "11_propiedades_de_los_ordinales.tex" 1797618684.02317 36826 d3279eb41572e5494e784bdb6e05ea98 ""
+  "12_aritmetica_ordinal.tex" 1797618834.30866 10187 6182030110f44765f9b1c23c99eddb0f ""
   "13_ultrafiltros.tex" 1795472958 8093 9e6d64be5c2bdb37d8fa608712a0370e ""
   "14_logica_de_primer_orden.tex" 1793837176 18144 4de63b4b696f0a40a057ace71adcfce8 ""
   "15_semantica_logica_de_primer_orden.tex" 1793837176 5450 39d7ca56fb11512cd199151e3dcad7dd ""
@@ -319,13 +319,13 @@
   "52_code.tex" 1790165252 1709 38dcc11e4f26e9e33992da192d7cc1fd ""
   "escudo-esfm.png" 1758820682 134199 8f709f8d720b75e08765a6ff7bb8f195 ""
   "logo-ipn.png" 1758820682 147498 40381edea393937dadfc6ef593c8c576 ""
-  "portada.aux" 1796929339.88402 729 0075f1d36897da23b422c66c85a5a87d "pdflatex"
+  "portada.aux" 1797618835.2707 729 0075f1d36897da23b422c66c85a5a87d "pdflatex"
   "portada.tex" 1782253104 2424 773218563445160e8de761a33dced65b ""
-  "thesis.aux" 1796929343.85804 12583 a56f4185eaac3cc0ce218cc0507774eb "pdflatex"
-  "thesis.bbl" 1796924512.72802 2109 15eded2fd4b960052dbcf1339ee7bb61 "bibtex thesis"
-  "thesis.out" 1796929343.86204 4635 c9fe5f0b91cd35227f6f8d2e4498429c "pdflatex"
+  "thesis.aux" 1797618838.52445 12738 9dfd761221c3db817fee138e0f887cb4 "pdflatex"
+  "thesis.bbl" 1797618776.79754 2109 15eded2fd4b960052dbcf1339ee7bb61 "bibtex thesis"
+  "thesis.out" 1797618838.52671 4635 cb4845d667d1d87910054c616d96676a "pdflatex"
   "thesis.tex" 1796924500.22357 13340 b8ed19934d634e7feeaa01bb56d99f00 ""
-  "thesis.toc" 1796929343.86204 2208 a344eef860c2c5b0c1b87c8f75596b1a "pdflatex"
+  "thesis.toc" 1797618838.52809 2208 50fdf641f3866a0c0ea15223319c4795 "pdflatex"
   (generated)
   "portada.aux"
   "thesis.aux"

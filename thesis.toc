@@ -5,24 +5,24 @@
 \contentsline {chapter}{Introducción}{11}{chapter*.6}%
 \contentsline {chapter}{\numberline {1}Preliminares}{15}{chapter.1}%
 \contentsline {section}{\numberline {1.1}Propiedades de los ordinales}{15}{section.1.1}%
-\contentsline {section}{\numberline {1.2}Aritmética ordinal}{27}{section.1.2}%
-\contentsline {section}{\numberline {1.3}Ultrafiltros}{31}{section.1.3}%
-\contentsline {section}{\numberline {1.4}Lógica de primer orden}{33}{section.1.4}%
+\contentsline {section}{\numberline {1.2}Aritmética ordinal}{28}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Ultrafiltros}{32}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Lógica de primer orden}{34}{section.1.4}%
 \contentsline {section}{\numberline {1.5}Semántica en la lógica de primer orden}{41}{section.1.5}%
 \contentsline {section}{\numberline {1.6}Teoría de la computabilidad}{43}{section.1.6}%
 \contentsline {section}{\numberline {1.7}Problema de la detención}{45}{section.1.7}%
-\contentsline {section}{\numberline {1.8}Los teoremas de incompletitud de Gödel}{50}{section.1.8}%
-\contentsline {chapter}{\numberline {2}Sucesiones e hidras}{59}{chapter.2}%
-\contentsline {section}{\numberline {2.1}Sucesiones de Goodstein}{59}{section.2.1}%
-\contentsline {section}{\numberline {2.2}Hidras asociadas a ordinales}{61}{section.2.2}%
-\contentsline {chapter}{\numberline {3}Sistema axiomático}{67}{chapter.3}%
-\contentsline {section}{\numberline {3.1}Los axiomas de Peano}{67}{section.3.1}%
-\contentsline {section}{\numberline {3.2}Ultraproductos}{69}{section.3.2}%
-\contentsline {section}{\numberline {3.3}Conjuntos $\alpha $-grandes}{79}{section.3.3}%
-\contentsline {chapter}{\numberline {4}La indemostrabilidad del teorema de Goodstein}{85}{chapter.4}%
-\contentsline {section}{\numberline {4.1}Los teoremas de Ketonen-Solovay}{85}{section.4.1}%
-\contentsline {section}{\numberline {4.2}Antes de la indemostrabilidad}{96}{section.4.2}%
-\contentsline {section}{\numberline {4.3}Indemostrabilidad}{109}{section.4.3}%
-\contentsline {chapter}{\numberline {A}Axioma de elección y lema de Zorn}{113}{appendix.Alph1}%
-\contentsline {chapter}{\numberline {B}Código que cálcula sucesiones de Goodstein}{115}{appendix.Alph2}%
-\contentsline {chapter}{Bibliografía}{119}{appendix*.28}%
+\contentsline {section}{\numberline {1.8}Los teoremas de incompletitud de Gödel}{51}{section.1.8}%
+\contentsline {chapter}{\numberline {2}Sucesiones e hidras}{61}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Sucesiones de Goodstein}{61}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Hidras asociadas a ordinales}{63}{section.2.2}%
+\contentsline {chapter}{\numberline {3}Sistema axiomático}{69}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Los axiomas de Peano}{69}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Ultraproductos}{71}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Conjuntos $\alpha $-grandes}{81}{section.3.3}%
+\contentsline {chapter}{\numberline {4}La indemostrabilidad del teorema de Goodstein}{87}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Los teoremas de Ketonen-Solovay}{87}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Antes de la indemostrabilidad}{98}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Indemostrabilidad}{111}{section.4.3}%
+\contentsline {chapter}{\numberline {A}Axioma de elección y lema de Zorn}{115}{appendix.Alph1}%
+\contentsline {chapter}{\numberline {B}Código que cálcula sucesiones de Goodstein}{117}{appendix.Alph2}%
+\contentsline {chapter}{Bibliografía}{121}{appendix*.30}%

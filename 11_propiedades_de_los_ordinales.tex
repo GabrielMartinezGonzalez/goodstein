@@ -116,7 +116,7 @@ WOT es una clase función\footnote{El concepto de función, formalmente, se defi
 \end{lem}
 \begin{proof}
     Sea $\al\in\text{ON}$ y $\beta\in\al$. Como $\al$ es transitivo, $\beta\subseteq\alpha$. La restricción de buen orden estricto a cualquier subconjunto de su dominio es un buen orden estricto. Por lo tanto, $\beta$ está estrictamente bien ordenado por $\in$. Para mostrar que $\beta$ es conjunto transitivo, asumamos $\gamma\in\beta$ y $\delta\in\gamma$. Se necesita probar que $\delta\in\beta$. Por la transitividad de $\alpha$, ambos $\gamma,\delta\in\alpha$. Más aún, como $\alpha$ está estrictamente bien ordenado por $\in$, se cumple la ley de tricotomía:
-    \[\delta\in\beta\lor\beta\in\delta\lor\beta=\gamma,\]
+    \[\delta\in\beta\lor\beta\in\delta\lor\beta=\delta,\]
     de los cuales, los últimos dos casos son imposibles. Así pues, $\beta\in\text{ON}$ y se concluye lo deseado.
 \end{proof}
 \begin{defn}
@@ -131,7 +131,7 @@ WOT es una clase función\footnote{El concepto de función, formalmente, se defi
     Sea $\al\in\text{ON}$ y sea $I\subseteq\al$ un segmento inicial del buen orden estricto $\lar{\alpha,\in}$. Si $I=\alpha$, entonces no hay nada que probar. Si $I$ es un segmento inicial propio de $\lar{\al,\in}$, entonces $I=I_\in(\zeta)$ para algún $\zeta\in\al$. Pero como el buen orden estricto es $\in$, tenemos que 
     \[I_\in(\zeta)=\set{\beta\in\al|\beta\in\zeta}.\] 
     Por transitividad de $\al$, el último conjunto es igual a \[\set{\beta|\beta\in\zeta}=\zeta.\] 
-    Como $\zeta\in\alpha$, del lema anterior tenemos que $\zeta\in\text{ON}$
+    Como $\zeta\in\alpha$, del lema {\ref{l4}} tenemos que $\zeta\in\text{ON}$
 \end{proof}
 \begin{defn}
     Sea $\lar{X,\preceq}$ un orden parcial. Un subconjunto $I\subseteq X$ es llamado un segmento inicial de $\lar{X,\preceq}$ si 
@@ -160,7 +160,7 @@ WOT es una clase función\footnote{El concepto de función, formalmente, se defi
             Por demostrar $(\alpha\in X)\land(\forall\beta\in X)(\alpha\in\beta\lor\alpha=\beta)$:
         Lo segundo es inmediato ya que, por como se definió $\alpha$, 
             \[(\forall\beta\in X)(\alpha\subseteq\beta).\] 
-            Luego, por el lema anterior, si $\beta\in\alpha$, tenemos que 
+            Luego, por el lema {\ref{l6}}, si $\beta\in\alpha$, tenemos que 
             \[\beta\in\beta,\] lo cuál es absurdo. Luego, tenemos que 
             \[\alpha\in\beta\lor\alpha=\beta.\] 
             Por otro lado, consideremos que $\alpha$ no es elemento de $X$; por lo anteriormente mostrado, dado cualquier $\beta$ elemento de $X$, tenemos que $\alpha\in\beta$, luego, como está en todos, está en la intersección:
@@ -184,16 +184,28 @@ Teniendo en cuenta resultados anteriores, se tiene de inmediato lo siguiente:
     \[\alpha\leq\beta\Longleftrightarrow\alpha\subseteq\beta.\]
 \end{prop}
 \begin{proof}
-    Sean $\al,\beta\in\ON$. Por un lema anterior, $(\forall\xi\in\ON)(\xi\subseteq\ON)$, entonces denotamos: 
+    Sean $\al,\beta\in\ON$. Por el lema {\ref{l4}}, $(\forall\xi\in\ON)(\xi\subseteq\ON)$, entonces denotamos: 
     \[\alpha=\set{\gamma\in\ON|\gamma<\alpha}\land\beta=\set{\gamma\in\ON|\gamma<\beta}.\] 
     Es evidente que 
     \[\alpha\leq\beta\Longrightarrow\alpha\subseteq\beta.\] 
     Asumiendo entonces $\alpha\subseteq\beta$:
     \begin{itemize}
         \item Si $\alpha=\beta$, no hay nada que probar.
-        \item Si $\alpha\neq\beta$, y tomamos $\gamma\in\beta\setminus\alpha$; como $\beta\not\in\alpha$, tenemos que se cumple $\alpha=\gamma$ o $\alpha\in\gamma\in\beta$, pero no ambas.
-            Como $\beta$ es transitivo, en ambos casos $\alpha\leq\beta$.
+        \item Si $\alpha\neq\beta$, entonces $\beta\setminus\alpha\neq\varnothing$. Sea $\xi$ el elemento mínimo de $\beta\setminus\alpha$. 
+            Sea $x\in\xi$. Como $\beta$ es transitivo, $x\in\beta$. Además, por la minimalidad de $\xi$, $x\in\alpha$. Luego, $\xi\subseteq\alpha$. Por el lema {\ref{l6}}, $\xi\in\alpha$ o $\xi=\alpha$. Pero $\xi\not\in\alpha$, por lo que $\xi=\alpha$; pues en caso contrario $x\in\beta\setminus\alpha$ y $x\in \xi$, lo que contradice esa minimalidad. Así,
+            \begin{equation}\tag{\ref{p8}.1}\label{p81}
+                \xi\subeq\alpha.
+            \end{equation}
+            Ahora, sea $x\in\alpha$. Como $\alpha\subseteq\beta$, $x\in\beta$. Por otro lado, $x\neq\xi$, pues $\xi\not\in\alpha$. Así, se cumple que 
+            \[x\in\xi\lor\xi\in x.\]
+            Si $\xi\in x$, entonces $x\in\beta\setminus\alpha$, lo cuál contradice $\xi\in\beta\setminus\alpha$. Luego, $x\in\xi$. Así, 
+            \begin{equation}\tag{\ref{p8}.2}\label{p82}
+                \alpha\subseteq\xi.
+            \end{equation}
+            Por {\eqref{p81}} y {\eqref{p82}}, tenemos que $\alpha=\xi$. Como $\xi\in\beta$, entonces $\alpha\in\beta$, en otras palabras
+            \[\alpha<\beta.\]
     \end{itemize}
+    Esto concluye la demostración.
 \end{proof}
 Supongamos que $\lar{X,\preceq}$ es un buen orden, y asumimos $y\not\in X$. En el libro {\cite[Capítulo 9]{SetTheory}} tenemos el material para demostrar que si $Y=X\cup\set y$ y $\preceq_Y=\preceq\cup\set{\lar{x,y}|x\in Y}$, entonces $\lar{Y,\preceq_Y}$ está también bien ordenado.
 \begin{prop}\label{ex7}
@@ -401,14 +413,14 @@ Los siguientes resultados muestran la relación entre los ordinales y los buenos
 \end{proof}
 \begin{thm}
     (Principio de Definición Recursiva Generalizado)\\
-    Sean $X,Z\neq\nt$, y sea $W$ una relación bien fundada sobre $Z$. Además, supónganse que $G$ es una función con valores en $X$ tal que $\text{dom}(G)$ consiste de todos los pares de la forma $\lar{f,z}$, donde $z\in Z$ y $f$ es una función que mapea $I_W(z)$ en $X$. Entonces, existe exactamente una función $F:Z\longrightarrow X$ tal que
+    Sean $X,Z\neq\nt$, y sea $W$ una relación bien fundada sobre $Z$. Además, supongamos que $G$ es una función con valores en $X$ tal que $\text{dom}(G)$ consiste de todos los pares de la forma $\lar{f,z}$, donde $z\in Z$ y $f$ es una función que mapea $I_W(z)$ en $X$. Entonces, existe exactamente una función $F:Z\longrightarrow X$ tal que
     \begin{equation}\tag{R}\label{R}
         (\forall z\in Z)(F(z)=G(F|I_W(z),z))
     \end{equation}
 \end{thm}
 \begin{thm}
     (Principio de Construcción Recursiva Generalizado)\\
-    Sean $X,Z\neq\nt$, y sea $W$ una relación bien fundada sobre $Z$. Además, supónganse que $G^*$ es una función con valores en $\PX\setminus\set{\nt}$ tal que $\text{dom}(G^*)$ consiste de todos los pares de la forma $\lar{f,z}$, donde $z\in Z$ y $f$ es una función que mapea $I_W(z)$ en $X$. Entonces, existe una función $F:Z\longrightarrow X$ tal que
+    Sean $X,Z\neq\nt$, y sea $W$ una relación bien fundada sobre $Z$. Además, supongamos que $G^*$ es una función con valores en $\PX\setminus\set{\nt}$ tal que $\text{dom}(G^*)$ consiste de todos los pares de la forma $\lar{f,z}$, donde $z\in Z$ y $f$ es una función que mapea $I_W(z)$ en $X$. Entonces, existe una función $F:Z\longrightarrow X$ tal que
     \begin{equation}\tag{R*}\label{R*}
         (\forall z\in Z)(F(z)\in G^*(F|I_W(z),z))
     \end{equation}
